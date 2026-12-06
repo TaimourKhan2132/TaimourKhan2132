@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 253" width="1200" height="253" role="img" aria-label="Taimour Khan. Python automation, data pipelines and applied machine learning.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Taimour Khan. Python automation, web scraping, data pipelines and applied machine learning.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -44,19 +44,19 @@
     }
   </style>
 
-  <rect width="1200" height="253" rx="18" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="252" rx="18" fill="none" stroke="#1e293b"/>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#1e293b"/>
 
   <g class="intro">
-    <text class="label" x="72" y="58">PYTHON AUTOMATION · APPLIED ML</text>
-    <text class="name" x="68" y="134">Taimour Khan</text>
+    <text class="label" x="72" y="84">DATA SCIENCE STUDENT · LAHORE</text>
+    <text class="name" x="68" y="164">Taimour Khan</text>
   </g>
 
-  <text class="lead" x="72" y="184">I build</text>
-  <text class="phrase p1" x="164" y="184">Python automations that run unattended.</text>
-  <text class="phrase p2" x="164" y="184">web scrapers that verify what they find.</text>
-  <text class="phrase p3" x="164" y="184">data pipelines with tests around them.</text>
-  <text class="phrase p4" x="164" y="184">machine learning models for fractures and ECGs.</text>
+  <text class="lead" x="72" y="216">I build</text>
+  <text class="phrase p1" x="164" y="216">Python automations that run unattended.</text>
+  <text class="phrase p2" x="164" y="216">web scrapers that prove what they claim.</text>
+  <text class="phrase p3" x="164" y="216">data pipelines with tests around them.</text>
+  <text class="phrase p4" x="164" y="216">machine learning models, evaluated honestly.</text>
 
-  <path class="pulse" d="M72 223 H420 l14 -5 l12 5 h40 l10 5 l12 -32 l14 46 l12 -19 h44 l18 -8 l18 8 H820 l14 -5 l12 5 h40 l10 5 l12 -32 l14 46 l12 -19 h44 l18 -8 l18 8 H1128"/>
+  <path class="pulse" d="M72 258 H420 l14 -6 l12 6 h40 l10 6 l12 -40 l14 58 l12 -24 h44 l18 -10 l18 10 H820 l14 -6 l12 6 h40 l10 6 l12 -40 l14 58 l12 -24 h44 l18 -10 l18 10 H1128"/>
 </svg>
