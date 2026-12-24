@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="4 projects shipped, 2 of them live. 1 first-author paper, presented at NEECON 2026. 600,000 labelled fracture hits built for my final-year project, RIFT. 380,000 police records in a weekly crime forecast. Each number names the repository it comes from.">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .lab { font-size: 13px; letter-spacing: 3px; fill: #c8ff2e; font-weight: 700; }
+    .num { font-size: 50px; font-weight: 800; fill: #f4f4f5; }
+    .c1 { font-size: 17px; fill: #f4f4f5; }
+    .c2 { font-size: 15px; fill: #8a8a93; }
+    .src { font-size: 12px; fill: #3a3a42; }
+    .t { opacity: 0; animation: up .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    .bar { fill: #c8ff2e; transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow .8s ease-out forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .t { animation: none; opacity: 1; } .bar { animation: none; transform: none; } }
+  </style>
+  <rect width="1200" height="210" rx="20" fill="#0c0c0e"/>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="none" stroke="#26262c"/>
+  <text class="mono lab" x="48" y="46">// PROOF, NOT ADJECTIVES</text>
+  <text class="mono src" x="1152" y="46" text-anchor="end">every number names its repo</text>
+  <g class="t" style="animation-delay: 0.10s">
+    <rect class="bar" style="animation-delay: 0.40s" x="48" y="74" width="28" height="4"/>
+    <text class="num" x="48" y="132">4</text>
+    <text class="c1" x="48" y="158">projects shipped</text>
+    <text class="c2" x="48" y="179">2 of them live</text>
+    <text class="mono src" x="48" y="198">↳ live: LeadForge, DailyPost</text>
+  </g>
+  <line x1="312" y1="70" x2="312" y2="180" stroke="#26262c"/>
+  <g class="t" style="animation-delay: 0.25s">
+    <rect class="bar" style="animation-delay: 0.55s" x="324" y="74" width="28" height="4"/>
+    <text class="num" x="324" y="132">1</text>
+    <text class="c1" x="324" y="158">first-author paper</text>
+    <text class="c2" x="324" y="179">presented, NEECON 2026</text>
+    <text class="mono src" x="324" y="198">↳ ecg-synthetic-research</text>
+  </g>
+  <line x1="588" y1="70" x2="588" y2="180" stroke="#26262c"/>
+  <g class="t" style="animation-delay: 0.40s">
+    <rect class="bar" style="animation-delay: 0.70s" x="600" y="74" width="28" height="4"/>
+    <text class="num" x="600" y="132">600,000</text>
+    <text class="c1" x="600" y="158">labelled fracture hits</text>
+    <text class="c2" x="600" y="179">built for my FYP</text>
+    <text class="mono src" x="600" y="198">↳ rift-fracture</text>
+  </g>
+  <line x1="864" y1="70" x2="864" y2="180" stroke="#26262c"/>
+  <g class="t" style="animation-delay: 0.55s">
+    <rect class="bar" style="animation-delay: 0.85s" x="876" y="74" width="28" height="4"/>
+    <text class="num" x="876" y="132">380,000</text>
+    <text class="c1" x="876" y="158">police records</text>
+    <text class="c2" x="876" y="179">in a weekly forecast</text>
+    <text class="mono src" x="876" y="198">↳ DenverCrime</text>
+  </g>
+</svg>
