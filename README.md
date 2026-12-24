@@ -1,33 +1,62 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Taimour Khan. Data Science student in Lahore. I build Python automations, web scrapers, data pipelines and machine learning models.">
+<img src="assets/hero.svg" width="100%" alt="Taimour Khan, data science student at UMT Lahore. The name shatters from a hit and reassembles. I build graph networks that predict how objects break, research with numbers you can trace, Python pipelines that run unattended, and ML models evaluated honestly.">
 
-<a href="mailto:taimourwk2132@gmail.com"><img src="https://img.shields.io/badge/Email-taimourwk2132%40gmail.com-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email taimourwk2132@gmail.com"></a>
-<a href="https://www.linkedin.com/in/taimour-khan-869476382"><img src="https://img.shields.io/badge/LinkedIn-Taimour%20Khan-0a66c2?style=for-the-badge" alt="LinkedIn: Taimour Khan"></a>
-<img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-UTC%2B5-475569?style=for-the-badge" alt="Lahore, Pakistan, UTC+5">
+<a href="mailto:taimourwk2132@gmail.com"><img src="https://img.shields.io/badge/EMAIL-taimourwk2132%40gmail.com-141418?style=for-the-badge&labelColor=c8ff2e" alt="Email taimourwk2132@gmail.com"></a>
+<a href="https://www.linkedin.com/in/taimour-khan-869476382"><img src="https://img.shields.io/badge/LINKEDIN-Taimour%20Khan-141418?style=for-the-badge&labelColor=c8ff2e" alt="LinkedIn: Taimour Khan"></a>
+<img src="https://img.shields.io/badge/BASED-Lahore%2C%20UTC%2B5-141418?style=for-the-badge&labelColor=c8ff2e" alt="Based in Lahore, Pakistan, UTC+5">
 
 </div>
 
 <br>
 
-<div align="center">
+<img src="assets/stats.svg" width="100%" alt="4 projects shipped, 2 of them live (LeadForge and DailyPost). 1 first-author paper, presented at NEECON 2026 (ecg-synthetic-research). 600,000 labelled fracture hits built for my final-year project (rift-fracture). 380,000 police records in a weekly forecast (DenverCrime).">
 
-Built to run unattended. Tested. Every number traceable to its source.
+## `01` &nbsp;whoami
 
-</div>
+```python
+tkr = {
+    "studying": "BS Data Science, University of Management and Technology, Lahore",
+    "building": "RIFT: a graph network that decides how a game object breaks",
+    "paper":    "Do AI-Generated ECG Images Help?  NEECON 2026, presented in Dubai",
+    "ships":    ["Python pipelines", "web scrapers", "ML models", "live web apps"],
+    "rule":     "every number on this page links back to its repo",
+}
+```
 
-<div align="center">
+## `02` &nbsp;featured work
+
 <table>
 <tr>
-<td align="center" width="25%"><b>4</b><br><sub>projects shipped, 2 of them live</sub></td>
-<td align="center" width="25%"><b>1</b><br><sub>first-author paper accepted</sub></td>
-<td align="center" width="25%"><b>325</b><br><sub>agencies researched by my pipeline</sub></td>
-<td align="center" width="25%"><b>380,000</b><br><sub>police records in my forecasting model</sub></td>
+<td width="55%" valign="middle">
+
+<a href="https://github.com/TaimourKhan2132/rift-fracture"><img src="assets/rift.svg" alt="Animated illustration of RIFT: an object pre-cut into cells, a hit, each link marked hold or break, and the broken pieces flying off. Illustration only, not model output."></a>
+
+</td>
+<td width="45%" valign="top">
+
+<h3>RIFT</h3>
+
+<b>Final-year project: a graph network that decides how a game object breaks.</b>
+
+<ul>
+<li>Learns from a slow physics-based reference and predicts, for every link between <b>256 cells</b>, whether it holds or breaks.</li>
+<li>Built the dataset: <b>2,000 shapes</b> in 7 families, <b>600,000</b> labelled hits.</li>
+<li>On a shape family it never trained on, partition agreement (ARI) is <b>0.700</b> against <b>0.635</b> for a radius-rule baseline.</li>
+<li>Still makes too many small pieces, and the README says so. Two families stay sealed for the final test.</li>
+</ul>
+
+<img src="https://img.shields.io/badge/PyTorch-141418?style=flat-square&logo=pytorch&logoColor=c8ff2e" alt="PyTorch">
+<img src="https://img.shields.io/badge/Graph%20neural%20networks-141418?style=flat-square" alt="Graph neural networks">
+<img src="https://img.shields.io/badge/CUDA-141418?style=flat-square&logo=nvidia&logoColor=c8ff2e" alt="CUDA">
+<img src="https://img.shields.io/badge/Unity%20Sentis-141418?style=flat-square&logo=unity&logoColor=c8ff2e" alt="Unity Sentis">
+<img src="https://img.shields.io/badge/C%23-141418?style=flat-square" alt="C#">
+
+<a href="https://github.com/TaimourKhan2132/rift-fracture"><b>View the code and results</b></a>
+
+</td>
 </tr>
 </table>
-</div>
-
-## Featured work
 
 <table>
 <tr>
@@ -46,12 +75,12 @@ Built to run unattended. Tested. Every number traceable to its source.
 <li>Drafts the outreach and <b>sends nothing</b>. A person sends each message.</li>
 </ul>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
-<img src="https://img.shields.io/badge/httpx-334155?style=flat-square" alt="httpx">
-<img src="https://img.shields.io/badge/BeautifulSoup-334155?style=flat-square" alt="BeautifulSoup">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
+<img src="https://img.shields.io/badge/Python-141418?style=flat-square&logo=python&logoColor=c8ff2e" alt="Python">
+<img src="https://img.shields.io/badge/Playwright-141418?style=flat-square" alt="Playwright">
+<img src="https://img.shields.io/badge/httpx-141418?style=flat-square" alt="httpx">
+<img src="https://img.shields.io/badge/BeautifulSoup-141418?style=flat-square" alt="BeautifulSoup">
+<img src="https://img.shields.io/badge/SQLite-141418?style=flat-square&logo=sqlite&logoColor=c8ff2e" alt="SQLite">
+<img src="https://img.shields.io/badge/pytest-141418?style=flat-square&logo=pytest&logoColor=c8ff2e" alt="pytest">
 
 <a href="https://github.com/TaimourKhan2132/Lead-Forge"><b>View the code</b></a> &nbsp;·&nbsp; <a href="https://taimourkhan2132.github.io/Lead-Forge/"><b>Open the live page</b></a>
 
@@ -62,20 +91,20 @@ Built to run unattended. Tested. Every number traceable to its source.
 
 <h3>Synthetic ECG augmentation</h3>
 
-<b>First-author paper, accepted at NEECON 2026, Dubai.</b>
+<b>First-author paper, presented at NEECON 2026, Dubai.</b> IEEE Xplore listing pending.
 
 <ul>
-<li>Asks whether synthetic ECG images help a model classify arrhythmia in <b>real patients</b>.</li>
+<li><i>Do AI-Generated ECG Images Help?</i> Asks whether synthetic ECG images help a model classify arrhythmia in <b>real patients</b>.</li>
 <li>Macro-F1 rose from <b>0.869 to 0.892</b> on PTB-XL (p &lt; 0.001 across 9 paired estimates).</li>
 <li><b>No leakage</b>: patients are grouped across folds and the test set is real ECGs only.</li>
 <li>Tests enforce those rules, and the tables can be recomputed without a GPU.</li>
 </ul>
 
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/EfficientNet-334155?style=flat-square" alt="EfficientNet">
-<img src="https://img.shields.io/badge/NeuroKit2-334155?style=flat-square" alt="NeuroKit2">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI">
+<img src="https://img.shields.io/badge/PyTorch-141418?style=flat-square&logo=pytorch&logoColor=c8ff2e" alt="PyTorch">
+<img src="https://img.shields.io/badge/EfficientNet-141418?style=flat-square" alt="EfficientNet">
+<img src="https://img.shields.io/badge/NeuroKit2-141418?style=flat-square" alt="NeuroKit2">
+<img src="https://img.shields.io/badge/scikit--learn-141418?style=flat-square&logo=scikitlearn&logoColor=c8ff2e" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Vertex%20AI-141418?style=flat-square&logo=googlecloud&logoColor=c8ff2e" alt="Vertex AI">
 
 <a href="https://github.com/TaimourKhan2132/ecg-synthetic-research"><b>View the code and results</b></a>
 
@@ -96,9 +125,9 @@ Built to run unattended. Tested. Every number traceable to its source.
 <li>Hardened before launch: <b>CSRF tokens</b>, prepared statements, rate limits and a login lockout.</li>
 </ul>
 
-<img src="https://img.shields.io/badge/PHP%208.2-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/No%20framework-334155?style=flat-square" alt="No framework">
+<img src="https://img.shields.io/badge/PHP%208.2-141418?style=flat-square&logo=php&logoColor=c8ff2e" alt="PHP 8.2">
+<img src="https://img.shields.io/badge/MySQL-141418?style=flat-square&logo=mysql&logoColor=c8ff2e" alt="MySQL">
+<img src="https://img.shields.io/badge/No%20framework-141418?style=flat-square" alt="No framework">
 
 <a href="https://github.com/TaimourKhan2132/dailypost"><b>View the code</b></a> &nbsp;·&nbsp; <a href="https://dailypostpk.page.gd"><b>Open the live site</b></a>
 
@@ -118,11 +147,11 @@ Built to run unattended. Tested. Every number traceable to its source.
 <li>Found and fixed a <b>7-hour timestamp bug</b> in the city's own data export.</li>
 </ul>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/LightGBM-2e7d32?style=flat-square" alt="LightGBM">
-<img src="https://img.shields.io/badge/H3-6a1b9a?style=flat-square" alt="H3">
-<img src="https://img.shields.io/badge/Optuna-334155?style=flat-square" alt="Optuna">
+<img src="https://img.shields.io/badge/Python-141418?style=flat-square&logo=python&logoColor=c8ff2e" alt="Python">
+<img src="https://img.shields.io/badge/pandas-141418?style=flat-square&logo=pandas&logoColor=c8ff2e" alt="pandas">
+<img src="https://img.shields.io/badge/LightGBM-141418?style=flat-square" alt="LightGBM">
+<img src="https://img.shields.io/badge/H3-141418?style=flat-square" alt="H3">
+<img src="https://img.shields.io/badge/Optuna-141418?style=flat-square" alt="Optuna">
 
 <a href="https://github.com/TaimourKhan2132/DenverCrime"><b>View the code and results</b></a>
 
@@ -130,20 +159,39 @@ Built to run unattended. Tested. Every number traceable to its source.
 </tr>
 </table>
 
-## Stack
+## `03` &nbsp;stack
 
-| Area | Tools |
-|:---|:---|
-| **Scraping and automation** | Python, Playwright, httpx, BeautifulSoup |
-| **Data** | pandas, SQL, SQLite, MySQL |
-| **Machine learning** | PyTorch, scikit-learn, LightGBM, NeuroKit2 |
-| **Web** | PHP, HTML, CSS |
-| **Tooling** | Git, GitHub Actions, pytest |
+<b>ML and research</b><br>
+<img src="https://img.shields.io/badge/PyTorch-141418?style=for-the-badge&logo=pytorch&logoColor=c8ff2e" alt="PyTorch">
+<img src="https://img.shields.io/badge/scikit--learn-141418?style=for-the-badge&logo=scikitlearn&logoColor=c8ff2e" alt="scikit-learn">
+<img src="https://img.shields.io/badge/LightGBM-141418?style=for-the-badge" alt="LightGBM">
+<img src="https://img.shields.io/badge/pandas-141418?style=for-the-badge&logo=pandas&logoColor=c8ff2e" alt="pandas">
+<img src="https://img.shields.io/badge/NeuroKit2-141418?style=for-the-badge" alt="NeuroKit2">
+<img src="https://img.shields.io/badge/CUDA-141418?style=for-the-badge&logo=nvidia&logoColor=c8ff2e" alt="CUDA">
+
+<b>Scraping and data</b><br>
+<img src="https://img.shields.io/badge/Python-141418?style=for-the-badge&logo=python&logoColor=c8ff2e" alt="Python">
+<img src="https://img.shields.io/badge/Playwright-141418?style=for-the-badge" alt="Playwright">
+<img src="https://img.shields.io/badge/httpx-141418?style=for-the-badge" alt="httpx">
+<img src="https://img.shields.io/badge/BeautifulSoup-141418?style=for-the-badge" alt="BeautifulSoup">
+<img src="https://img.shields.io/badge/SQL-141418?style=for-the-badge" alt="SQL">
+<img src="https://img.shields.io/badge/SQLite-141418?style=for-the-badge&logo=sqlite&logoColor=c8ff2e" alt="SQLite">
+<img src="https://img.shields.io/badge/MySQL-141418?style=for-the-badge&logo=mysql&logoColor=c8ff2e" alt="MySQL">
+
+<b>Web, games and tooling</b><br>
+<img src="https://img.shields.io/badge/PHP-141418?style=for-the-badge&logo=php&logoColor=c8ff2e" alt="PHP">
+<img src="https://img.shields.io/badge/C%23-141418?style=for-the-badge" alt="C#">
+<img src="https://img.shields.io/badge/Unity%20Sentis-141418?style=for-the-badge&logo=unity&logoColor=c8ff2e" alt="Unity Sentis">
+<img src="https://img.shields.io/badge/Git-141418?style=for-the-badge&logo=git&logoColor=c8ff2e" alt="Git">
+<img src="https://img.shields.io/badge/GitHub%20Actions-141418?style=for-the-badge&logo=githubactions&logoColor=c8ff2e" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/pytest-141418?style=for-the-badge&logo=pytest&logoColor=c8ff2e" alt="pytest">
 
 <br>
 
+<a href="mailto:taimourwk2132@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something that holds up. Taimour Khan, Lahore, UTC+5. Click to email."></a>
+
 <div align="center">
 
-<b>Get in touch:</b> <a href="mailto:taimourwk2132@gmail.com">taimourwk2132@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/taimour-khan-869476382">LinkedIn</a>
+<a href="mailto:taimourwk2132@gmail.com">taimourwk2132@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/taimour-khan-869476382">LinkedIn</a>
 
 </div>
