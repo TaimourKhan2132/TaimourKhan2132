@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Taimour Khan, data science student at UMT Lahore. The name shatters and reassembles. I build graph networks that predict how objects break, research with numbers you can trace, Python pipelines that run unattended, and ML models evaluated honestly.">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#26262c"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c0c0e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0c0c0e" stop-opacity="1"/>
+    </linearGradient>
+    <text id="t" x="64" y="232" textLength="1072" lengthAdjust="spacingAndGlyphs"
+          font-family='"Arial Black", "Segoe UI Black", Impact, "Helvetica Neue", Arial, sans-serif' font-weight="900" font-size="112" fill="#f4f4f5">TAIMOUR KHAN</text>
+    <clipPath id="c0"><polygon points="56.0,128.0 139.4,128.0 56.0,197.8"/></clipPath>
+    <clipPath id="c1"><polygon points="144.8,128.0 252.0,128.0 234.2,171.7 153.0,144.3"/></clipPath>
+    <clipPath id="c2"><polygon points="252.0,128.0 318.3,128.0 328.4,168.3 238.8,185.2 234.2,171.7"/></clipPath>
+    <clipPath id="c3"><polygon points="318.3,128.0 417.8,128.0 381.4,184.3 346.6,195.2 328.4,168.3"/></clipPath>
+    <clipPath id="c4"><polygon points="487.4,128.0 561.2,128.0 563.4,165.8 534.0,187.1"/></clipPath>
+    <clipPath id="c5"><polygon points="561.2,128.0 649.7,128.0 649.9,131.9 638.6,173.7 610.9,186.2 563.4,165.8"/></clipPath>
+    <clipPath id="c6"><polygon points="649.7,128.0 746.0,128.0 734.3,174.2 649.9,131.9"/></clipPath>
+    <clipPath id="c7"><polygon points="746.0,128.0 811.3,128.0 780.3,186.1 736.7,183.4 734.3,174.2"/></clipPath>
+    <clipPath id="c8"><polygon points="849.9,128.0 955.0,128.0 943.3,148.2 877.0,186.6 865.5,180.1"/></clipPath>
+    <clipPath id="c9"><polygon points="973.1,128.0 1073.5,128.0 1036.1,193.3 997.0,177.5"/></clipPath>
+    <clipPath id="c10"><polygon points="1073.9,128.0 1144.0,128.0 1144.0,182.5 1121.8,177.2"/></clipPath>
+    <clipPath id="c11"><polygon points="139.4,128.0 144.8,128.0 153.0,144.3 151.3,191.2 61.6,244.0 56.0,244.0 56.0,197.8"/></clipPath>
+    <clipPath id="c12"><polygon points="156.1,197.8 151.3,191.2 153.0,144.3 234.2,171.7 238.8,185.2 237.7,201.7"/></clipPath>
+    <clipPath id="c13"><polygon points="239.4,211.8 237.7,201.7 238.8,185.2 328.4,168.3 346.6,195.2 337.7,224.4"/></clipPath>
+    <clipPath id="c14"><polygon points="417.8,128.0 467.3,128.0 464.2,176.7 430.9,211.8 381.4,184.3"/></clipPath>
+    <clipPath id="c15"><polygon points="467.3,128.0 487.4,128.0 534.0,187.1 522.0,233.4 464.2,176.7"/></clipPath>
+    <clipPath id="c16"><polygon points="581.0,244.0 523.4,244.0 522.0,233.4 534.0,187.1 563.4,165.8 610.9,186.2"/></clipPath>
+    <clipPath id="c17"><polygon points="650.7,189.5 638.6,173.7 649.9,131.9 734.3,174.2 736.7,183.4 725.1,205.0"/></clipPath>
+    <clipPath id="c18"><polygon points="811.3,128.0 849.9,128.0 865.5,180.1 813.9,225.2 780.3,186.1"/></clipPath>
+    <clipPath id="c19"><polygon points="933.7,244.0 926.6,244.0 877.0,186.6 943.3,148.2 944.4,224.4"/></clipPath>
+    <clipPath id="c20"><polygon points="955.0,128.0 973.1,128.0 997.0,177.5 944.4,224.4 943.3,148.2"/></clipPath>
+    <clipPath id="c21"><polygon points="1073.5,128.0 1073.9,128.0 1121.8,177.2 1052.6,244.0 1052.2,244.0 1036.1,193.3"/></clipPath>
+    <clipPath id="c22"><polygon points="172.5,244.0 61.6,244.0 151.3,191.2 156.1,197.8"/></clipPath>
+    <clipPath id="c23"><polygon points="228.5,244.0 172.5,244.0 156.1,197.8 237.7,201.7 239.4,211.8"/></clipPath>
+    <clipPath id="c24"><polygon points="339.1,244.0 228.5,244.0 239.4,211.8 337.7,224.4"/></clipPath>
+    <clipPath id="c25"><polygon points="440.0,244.0 339.1,244.0 337.7,224.4 346.6,195.2 381.4,184.3 430.9,211.8"/></clipPath>
+    <clipPath id="c26"><polygon points="523.4,244.0 440.0,244.0 430.9,211.8 464.2,176.7 522.0,233.4"/></clipPath>
+    <clipPath id="c27"><polygon points="658.1,244.0 581.0,244.0 610.9,186.2 638.6,173.7 650.7,189.5"/></clipPath>
+    <clipPath id="c28"><polygon points="727.1,244.0 658.1,244.0 650.7,189.5 725.1,205.0"/></clipPath>
+    <clipPath id="c29"><polygon points="810.0,244.0 727.1,244.0 725.1,205.0 736.7,183.4 780.3,186.1 813.9,225.2"/></clipPath>
+    <clipPath id="c30"><polygon points="926.6,244.0 810.0,244.0 813.9,225.2 865.5,180.1 877.0,186.6"/></clipPath>
+    <clipPath id="c31"><polygon points="1052.2,244.0 933.7,244.0 944.4,224.4 997.0,177.5 1036.1,193.3"/></clipPath>
+    <clipPath id="c32"><polygon points="1144.0,182.5 1144.0,244.0 1052.6,244.0 1121.8,177.2"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .label { font-size: 15px; letter-spacing: 3px; fill: #c8ff2e; font-weight: 700; }
+    .status { font-size: 13px; letter-spacing: 2px; fill: #8a8a93; }
+    .live { fill: #c8ff2e; animation: live 2s ease-in-out infinite; }
+    .lead { font-size: 24px; fill: #8a8a93; }
+    .ph { font-size: 24px; fill: #f4f4f5; opacity: 0; animation: ph 14s infinite; }
+    .foot { font-size: 13px; letter-spacing: 2px; fill: #3a3a42; }
+    .crack { fill: none; stroke: #c8ff2e; stroke-width: 1.3; opacity: 0; animation: crack 9s infinite; }
+    .ring { fill: none; stroke: #ff5c72; stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ring 9s infinite; }
+    .pc { transform-box: view-box; }
+    .gl { stroke: #3a3a42; stroke-width: 1.4; }
+    .brk { animation: brk 9s infinite; }
+    @keyframes brk { 0%,44% { stroke: #3a3a42; } 48%,70% { stroke: #ff5c72; stroke-width: 2.6; } 80%,100% { stroke: #3a3a42; } }
+    .whole { animation: whole 9s infinite; }
+    @keyframes whole { 0%,45% { opacity: 1; } 45.5%,79.5% { opacity: 0; } 80%,100% { opacity: 1; } }
+    @keyframes live { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    @keyframes ph { 0% { opacity: 0; transform: translateX(-10px); } 3.0%,21.5% { opacity: 1; transform: translateX(0); } 25.0%,100% { opacity: 0; transform: translateX(10px); } }
+    @keyframes crack { 0%,44% { opacity: 0; } 47% { opacity: 1; } 64% { opacity: .8; } 76%,100% { opacity: 0; } }
+    @keyframes ring { 0%,42% { opacity: 0; transform: scale(.3); } 45% { opacity: 1; } 56%,100% { opacity: 0; transform: scale(4); } }
+    @keyframes m0 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-8.6px,-0.7px) rotate(0.7deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m1 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-11.8px,-1.3px) rotate(-1.6deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m2 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-14.8px,-1.5px) rotate(1.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m3 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-19.3px,-2.1px) rotate(2.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m4 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-34.1px,-5.6px) rotate(3.6deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m5 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-43.9px,-8.6px) rotate(-7.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m6 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-50.8px,-41.6px) rotate(-8.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m7 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(58.6px,-34.5px) rotate(-9.5deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m8 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(41.3px,-8.3px) rotate(-6.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m9 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(26.7px,-3.5px) rotate(-4.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m10 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(19.3px,-2.4px) rotate(2.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m11 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-9.1px,-0.2px) rotate(1.0deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m12 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-11.4px,-0.5px) rotate(1.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m13 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-15.5px,-0.1px) rotate(1.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m14 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-24.1px,-2.0px) rotate(-2.7deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m15 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-30.3px,-1.3px) rotate(3.6deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m16 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-36.7px,5.3px) rotate(-5.5deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m17 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-58.8px,0.2px) rotate(8.2deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m18 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(54.0px,-1.7px) rotate(-5.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m19 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(37.5px,2.9px) rotate(6.0deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m20 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(32.8px,-2.2px) rotate(3.2deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m21 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(22.5px,-0.5px) rotate(-3.2deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m22 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-9.5px,0.3px) rotate(0.8deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m23 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-11.5px,0.4px) rotate(1.4deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m24 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-14.6px,1.0px) rotate(-2.0deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m25 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-20.3px,1.4px) rotate(-3.0deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m26 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-26.9px,3.0px) rotate(4.5deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m27 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-42.6px,13.7px) rotate(-7.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m28 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(-39.8px,34.2px) rotate(-9.6deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m29 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(25.5px,49.2px) rotate(8.1deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m30 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(41.1px,14.3px) rotate(7.9deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m31 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(28.1px,3.4px) rotate(2.8deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @keyframes m32 { 0%,45% { transform: translate(0,0) rotate(0deg); } 54%,66% { transform: translate(19.5px,1.2px) rotate(2.3deg); } 80%,100% { transform: translate(0,0) rotate(0deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .pc, .crack, .ring, .ph, .live, .whole, .brk { animation: none !important; }
+      .p0 { opacity: 1; }
+    }
+  </style>
+  <rect width="1200" height="400" rx="20" fill="#0c0c0e"/>
+  <rect width="1200" height="400" rx="20" fill="url(#dots)" opacity=".7"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="#26262c"/>
+  <text class="mono label" x="64" y="72">TKR // DATA SCIENCE STUDENT · UMT LAHORE</text>
+  <circle class="live" cx="879" cy="67" r="5"/>
+  <text class="mono status" x="1136" y="72" text-anchor="end">FYP: RIFT · PHASE 2 TRAINING</text>
+  <use class="whole" href="#t" xlink:href="#t"/>
+  <g class="pc" style="transform-origin: 83.8px 151.3px; animation: m0 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c0)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 204.1px 143.6px; animation: m1 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c1)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 280.2px 154.2px; animation: m2 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c2)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 363.1px 154.5px; animation: m3 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c3)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="318.3,128.0 417.8,128.0 381.4,184.3 346.6,195.2 328.4,168.3"/>
+  </g>
+  <g class="pc" style="transform-origin: 532.9px 150.3px; animation: m4 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c4)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="487.4,128.0 561.2,128.0 563.4,165.8 534.0,187.1"/>
+  </g>
+  <g class="pc" style="transform-origin: 604.9px 152.2px; animation: m5 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c5)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="561.2,128.0 649.7,128.0 649.9,131.9 638.6,173.7 610.9,186.2 563.4,165.8"/>
+  </g>
+  <g class="pc" style="transform-origin: 707.9px 143.5px; animation: m6 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c6)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="649.7,128.0 746.0,128.0 734.3,174.2 649.9,131.9"/>
+  </g>
+  <g class="pc" style="transform-origin: 768.4px 154.9px; animation: m7 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c7)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="746.0,128.0 811.3,128.0 780.3,186.1 736.7,183.4 734.3,174.2"/>
+  </g>
+  <g class="pc" style="transform-origin: 895.6px 149.5px; animation: m8 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c8)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="849.9,128.0 955.0,128.0 943.3,148.2 877.0,186.6 865.5,180.1"/>
+  </g>
+  <g class="pc" style="transform-origin: 1022.7px 152.9px; animation: m9 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c9)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="973.1,128.0 1073.5,128.0 1036.1,193.3 997.0,177.5"/>
+  </g>
+  <g class="pc" style="transform-origin: 1119.3px 149.1px; animation: m10 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c10)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="1073.9,128.0 1144.0,128.0 1144.0,182.5 1121.8,177.2"/>
+  </g>
+  <g class="pc" style="transform-origin: 106.4px 187.1px; animation: m11 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c11)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 190.7px 178.3px; animation: m12 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c12)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 295.5px 197.3px; animation: m13 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c13)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 429.7px 166.1px; animation: m14 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c14)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="417.8,128.0 467.3,128.0 464.2,176.7 430.9,211.8 381.4,184.3"/>
+  </g>
+  <g class="pc" style="transform-origin: 497.3px 176.3px; animation: m15 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c15)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="467.3,128.0 487.4,128.0 534.0,187.1 522.0,233.4 464.2,176.7"/>
+  </g>
+  <g class="pc" style="transform-origin: 563.3px 208.3px; animation: m16 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c16)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="581.0,244.0 523.4,244.0 522.0,233.4 534.0,187.1 563.4,165.8 610.9,186.2"/>
+  </g>
+  <g class="pc" style="transform-origin: 684.2px 172.9px; animation: m17 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c17)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="650.7,189.5 638.6,173.7 649.9,131.9 734.3,174.2 736.7,183.4 725.1,205.0"/>
+  </g>
+  <g class="pc" style="transform-origin: 823.8px 172.1px; animation: m18 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c18)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="811.3,128.0 849.9,128.0 865.5,180.1 813.9,225.2 780.3,186.1"/>
+  </g>
+  <g class="pc" style="transform-origin: 920.3px 196.2px; animation: m19 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c19)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="933.7,244.0 926.6,244.0 877.0,186.6 943.3,148.2 944.4,224.4"/>
+  </g>
+  <g class="pc" style="transform-origin: 964.2px 170.7px; animation: m20 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c20)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="955.0,128.0 973.1,128.0 997.0,177.5 944.4,224.4 943.3,148.2"/>
+  </g>
+  <g class="pc" style="transform-origin: 1073.8px 184.7px; animation: m21 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c21)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="1073.5,128.0 1073.9,128.0 1121.8,177.2 1052.6,244.0 1052.2,244.0 1036.1,193.3"/>
+  </g>
+  <g class="pc" style="transform-origin: 129.1px 226.1px; animation: m22 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c22)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 199.1px 220.5px; animation: m23 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c23)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 281.7px 231.0px; animation: m24 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c24)"><use href="#t" xlink:href="#t"/></g>
+  </g>
+  <g class="pc" style="transform-origin: 384.7px 219.6px; animation: m25 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c25)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="440.0,244.0 339.1,244.0 337.7,224.4 346.6,195.2 381.4,184.3 430.9,211.8"/>
+  </g>
+  <g class="pc" style="transform-origin: 472.1px 219.3px; animation: m26 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c26)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="523.4,244.0 440.0,244.0 430.9,211.8 464.2,176.7 522.0,233.4"/>
+  </g>
+  <g class="pc" style="transform-origin: 625.0px 215.9px; animation: m27 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c27)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="658.1,244.0 581.0,244.0 610.9,186.2 638.6,173.7 650.7,189.5"/>
+  </g>
+  <g class="pc" style="transform-origin: 688.3px 220.2px; animation: m28 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c28)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="727.1,244.0 658.1,244.0 650.7,189.5 725.1,205.0"/>
+  </g>
+  <g class="pc" style="transform-origin: 765.2px 217.2px; animation: m29 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c29)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="810.0,244.0 727.1,244.0 725.1,205.0 736.7,183.4 780.3,186.1 813.9,225.2"/>
+  </g>
+  <g class="pc" style="transform-origin: 864.8px 221.4px; animation: m30 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c30)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="926.6,244.0 810.0,244.0 813.9,225.2 865.5,180.1 877.0,186.6"/>
+  </g>
+  <g class="pc" style="transform-origin: 998.2px 218.6px; animation: m31 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c31)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="1052.2,244.0 933.7,244.0 944.4,224.4 997.0,177.5 1036.1,193.3"/>
+  </g>
+  <g class="pc" style="transform-origin: 1111.7px 218.0px; animation: m32 9s cubic-bezier(.2,.8,.2,1) infinite">
+    <g clip-path="url(#c32)"><use href="#t" xlink:href="#t"/></g>
+    <polygon class="crack" points="1144.0,182.5 1144.0,244.0 1052.6,244.0 1121.8,177.2"/>
+  </g>
+  <circle class="ring" cx="742" cy="168" r="12"/>
+  <text class="mono lead" x="64" y="302">> I build</text>
+  <text class="mono ph p0" x="208" y="302">graph networks that predict how objects break.</text>
+  <text class="mono ph p1" x="208" y="302" style="animation-delay: 3.5s">research with numbers you can trace.</text>
+  <text class="mono ph p2" x="208" y="302" style="animation-delay: 7s">Python pipelines that run unattended.</text>
+  <text class="mono ph p3" x="208" y="302" style="animation-delay: 10.5s">ML models, evaluated honestly.</text>
+  <line x1="64" y1="342" x2="1136" y2="342" stroke="#26262c"/>
+  <text class="mono foot" x="64" y="370">ML RESEARCH  ·  GRAPH NEURAL NETWORKS  ·  PYTHON  ·  LAHORE, PK  ·  UTC+5</text>
+</svg>
