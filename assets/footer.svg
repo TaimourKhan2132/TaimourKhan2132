@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Let's build something that holds up. An ECG-style pulse line draws across.">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, Menlo, monospace; }
+    .pulse { fill: none; stroke: #c8ff2e; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round;
+             stroke-dasharray: 1300; stroke-dashoffset: 1300; animation: draw 6s ease-in-out infinite; }
+    .big { font-size: 30px; font-weight: 800; fill: #f4f4f5; }
+    .sm { font-size: 14px; letter-spacing: 2px; fill: #8a8a93; }
+    @keyframes draw { 0% { stroke-dashoffset: 1300; } 50%,75% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1300; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <rect width="1200" height="150" rx="20" fill="#0c0c0e"/>
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="20" fill="none" stroke="#26262c"/>
+  <text class="big" x="48" y="66">Let&#8217;s build something that holds up.</text>
+  <text class="mono sm" x="48" y="98">TAIMOUR KHAN  ·  LAHORE, PK  ·  UTC+5</text>
+  <path class="pulse" d="M640 92 H760 l10 -6 l10 6 h28 l8 6 l10 -48 l12 66 l10 -28 h34 l14 -10 l14 10 H1152"/>
+</svg>
