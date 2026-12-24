@@ -105,7 +105,7 @@
   <rect width="1200" height="400" rx="20" fill="url(#dots)" opacity=".7"/>
   <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="#26262c"/>
   <text class="mono label" x="64" y="72">TKR // DATA SCIENCE STUDENT · UMT LAHORE</text>
-  <circle class="live" cx="879" cy="67" r="5"/>
+  <circle class="live" cx="848" cy="67" r="5"/>
   <text class="mono status" x="1136" y="72" text-anchor="end">FYP: RIFT · PHASE 2 TRAINING</text>
   <use class="whole" href="#t" xlink:href="#t"/>
   <g class="pc" style="transform-origin: 83.8px 151.3px; animation: m0 9s cubic-bezier(.2,.8,.2,1) infinite">
@@ -233,10 +233,10 @@
   </g>
   <circle class="ring" cx="742" cy="168" r="12"/>
   <text class="mono lead" x="64" y="302">> I build</text>
-  <text class="mono ph p0" x="208" y="302">graph networks that predict how objects break.</text>
-  <text class="mono ph p1" x="208" y="302" style="animation-delay: 3.5s">research with numbers you can trace.</text>
-  <text class="mono ph p2" x="208" y="302" style="animation-delay: 7s">Python pipelines that run unattended.</text>
-  <text class="mono ph p3" x="208" y="302" style="animation-delay: 10.5s">ML models, evaluated honestly.</text>
+  <text class="mono ph p0" x="222" y="302">graph networks that predict how objects break.</text>
+  <text class="mono ph p1" x="222" y="302" style="animation-delay: 3.5s">research with numbers you can trace.</text>
+  <text class="mono ph p2" x="222" y="302" style="animation-delay: 7s">Python pipelines that run unattended.</text>
+  <text class="mono ph p3" x="222" y="302" style="animation-delay: 10.5s">ML models, evaluated honestly.</text>
   <line x1="64" y1="342" x2="1136" y2="342" stroke="#26262c"/>
   <text class="mono foot" x="64" y="370">ML RESEARCH  ·  GRAPH NEURAL NETWORKS  ·  PYTHON  ·  LAHORE, PK  ·  UTC+5</text>
 </svg>
